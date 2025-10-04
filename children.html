@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-sVb+N8XMj9PHQ6Yv3T/Fz+ZzjlsH4MFlVwrHKE5Yl9X5Ttr3OBPCiRIVp6DZXg1iLwLV0n4LPJRxK1kI5KVxwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    integrity="sha512-pap/VHnbk+t+M0EhYPdL5X/0cHvG5zN8nDg5H4G3Vp+1w1zq1qfE0eEKFgnCz6C+HnFqTfX+zF6B/1+p+Tz9Gw=="crossorigin="anonymous"
+    referrerpolicy="no-referrer" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="children.css">
+  </head>
+<body>
+  <div class="navbar">
+    <div class="header"><img src="images/reading.png" alt="logo"></div>
+    <div class="logo">Kider</div>
+
+    <!-- Hamburger -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <div></div><div></div><div></div>
+    </div>
+
+    <!-- Nav Links with Button inside -->
+    <div class="nav-links">
+      <a href="children.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="classes.html">Classes</a>
+      <div class="dropdown">
+        <span class="dropbtn">Pages ▾</span>
+        <div class="dropdown-content">
+          <a href="about.html">Become a teacher</a>
+          <a href="">school facilities</a>
+          <a href="#">Popular Teachers</a>
+          <a href="#">make appointment</a>
+          <a href="#">Testimonial</a>
+          <a href="#">404 Error</a>
+        </div>
+      </div>
+      <a href="contact.html">Contact Us</a>
+      <button class="btnn">Join Us →</button>
+    </div>
+  </div>
+
+ <!-- Hero Section with Slideshow -->
+  <div class="hero" data-aos="fade-up">
+    <img class="slides" src="images/iStock-1026632588.webp" alt="Slide 1">
+    <img class="slides" src="images/carousel-2.jpg" alt="Slide 2">
+    <img class="slides" src="images/carousel-1.jpg" alt="Slide 3">
+
+    <!-- Hero Text -->
+    <div class="hero-text">
+      <h1>The Best Kindergarten School For Your Child</h1>
+      <p>Vero elitr justo clita lorem. Ipsum dolor at sed stet sit diam no. Kasd rebum ipsum et diam, justo clita et kasd rebum sea elitr.</p>
+      <div class="hero-buttons">
+        <button class="btn" >Learn More</button>
+        <button class="btn-dark">Our Classes</button>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <a class="prev" onclick="plusSlides(-1)">❮</a>
+    <a class="next" onclick="plusSlides(1)">❯</a>
+  </div>
+<br><br>
+  <p class="para3">School Facilities</p>
+  <p class="para4">
+    Eirmod sed ipsum dolor sit rebum labore magna erat. Tempor ut dolore lorem<br> kasd
+    vero ipsum sit eirmod sit. Ipsum diam justo sed rebum vero dolor duo.
+  </p>
+
+<br><br>
+
+
+<section>
+    <div class="facilities" data-aos="fade-right">
+<div class="facility">
+        <div class="icon-circle bus">🚌</div>
+        <div class="circle bus">
+          <h3>School Bus</h3>
+          <p>Eirmod sed ipsum dolor sit rebum magna erat lorem kasd vero ipsum sit.</p>
+        </div>
+      </div>
+
+      <div class="facility">
+        <div class="icon-circle play">⚽</div>
+        <div class="circle play">
+          <h3>Playground</h3>
+          <p>Eirmod sed ipsum dolor sit rebum magna erat lorem kasd vero ipsum sit.</p>
+        </div>
+      </div>
+
+      <div class="facility">
+        <div class="icon-circle canteen">🍎</div>
+        <div class="circle canteen">
+          <h3>Healthy Canteen</h3>
+          <p>Eirmod sed ipsum dolor sit rebum magna erat lorem kasd vero ipsum sit.</p>
+        </div>
+      </div>
+
+      <div class="facility">
+        <div class="icon-circle learning">📘</div>
+        <div class="circle learning">
+          <h3>Positive Learning</h3>
+          <p>Eirmod sed ipsum dolor sit rebum magna erat lorem kasd vero ipsum sit.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+<br><br>
+<div class="section">
+    <!-- Left column -->
+    <div class="left-col">
+      <p class="para5">Learn More About Our Work And Our<br>Cultural Activities</p>
+
+      <p class="para6">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et
+        eos. Clita erat ipsum et lorem et sit, sed stet lorem sit clita duo justo magna dolore erat amet</p>
+
+      <p class="para7">Stet no et lorem dolor et diam, amet duo ut dolore vero eos. No stet est diam rebum
+        amet diam ipsum. Clita clita labore, dolor duo nonumy clita sit at, sed sit sanctus
+        dolor eos, ipsum labore duo duo sit no sea diam. Et dolor et kasd ea. Eirmod diam at dolor est vero nonumy magna.</p>
+
+      <a href="#" class="btn3">Read more</a>
+
+      <div class="profile-box">
+        <div class="profile">
+          <img src="https://themewagon.github.io/kider/img/user.jpg" alt="Profile">
+        </div>
+        <div class="para8">
+          <p>John Doe<br>CEO & Founder</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right column -->
+    <div class="right-col" data-aos="flip-down">
+      <div class="big-img">
+        <img src="images/about-1.jpg" alt="About 1">
+      </div>
+      <div class="small-imgs">
+        <img src="images/about-2.jpg" alt="About 2">
+        <img src="images/about-3.jpg" alt="About 3">
+      </div>
+    </div>
+  </div>
+
+   <div class="call-section">
+    <!-- Left: Image -->
+    <div class="pic">
+      <img src="images/call-to-action.jpg" alt="">
+    </div>
+
+    <!-- Right: Text Box -->
+    <div class="bg">
+      <p class="para9">Become A Teacher</p>
+      <p class="para10">
+        Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet
+        diam et eos. Clita erat ipsum et lorem et sit, sed stet lorem sit clita duo justo
+        magna dolore erat amet.
+      </p>
+      <div class="btn4">
+        <a href="#">Get start now</a>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <p class="para11">School Classes</p>
+    <p class="para12">
+      Eirmod sed ipsum dolor sit rebum labore magna erat. Tempor ut dolore lorem kasd 
+      vero ipsum sit eirmod sit. Ipsum diam justo sed rebum vero dolor duo.
+    </p>
+  </div>
+
+<!-- Cad 1st Row -->
+  <div class="cad" data-aos="zoom-out-left">
+    <div class="cad-img">
+      <img class="main-img" src="images/classes-1.jpg" alt="">
+      <h3>Language & Speaking</h3>
+      <div class="teacher">
+        <div class="teacher-left">
+          <img src="images/user.jpg" alt="">
+          <p><b>Jhon Doe</b><br>Teacher</p>
+        </div>
+        <div class="price">$99</div>
+      </div>
+      <div class="details">
+        <div class="age"><span>Age:</span>3-5 Years</div>
+        <div class="time"><span>Time:</span>9-10 AM</div>
+        <div class="capacity"><span>Capacity:</span>30 Kids</div>
+      </div>
+    </div>
+
+    <div class="cad-img">
+      <img class="main-img" src="images/classes-2.jpg" alt="">
+      <h3>Religion & History</h3>
+      <div class="teacher">
+        <div class="teacher-left">
+          <img src="images/user.jpg" alt="">
+          <p><b>Jhon Doe</b><br>Teacher</p>
+        </div>
+        <div class="price">$99</div>
+      </div>
+      <div class="details">
+        <div class="age"><span>Age:</span>3-5 Years</div>
+        <div class="time"><span>Time:</span>9-10 AM</div>
+        <div class="capacity"><span>Capacity:</span>30 Kids</div>
+      </div>
+    </div>
+
+    <div class="cad-img">
+      <img class="main-img" src="images/classes-3.jpg" alt="">
+      <h3>General Knowledge</h3>
+      <div class="teacher">
+        <div class="teacher-left">
+          <img src="images/user.jpg" alt="">
+          <p><b>Jhon Doe</b><br>Teacher</p>
+        </div>
+        <div class="price">$99</div>
+      </div>
+      <div class="details">
+        <div class="age"><span>Age:</span>3-5 Years</div>
+        <div class="time"><span>Time:</span>9-10 AM</div>
+        <div class="capacity"><span>Capacity:</span>30 Kids</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cad 2nd Row -->
+  <div class="cad" data-aos="zoom-out-left">
+    <div class="cad-img">
+      <img class="main-img" src="images/classes-4.jpg" alt="">
+      <h3>Drawing & Arts</h3>
+      <div class="teacher">
+        <div class="teacher-left">
+          <img src="images/user.jpg" alt="">
+          <p><b>Jhon Doe</b><br>Teacher</p>
+        </div>
+        <div class="price">$99</div>
+      </div>
+      <div class="details">
+        <div class="age"><span>Age:</span>3-5 Years</div>
+        <div class="time"><span>Time:</span>9-10 AM</div>
+        <div class="capacity"><span>Capacity:</span>30 Kids</div>
+      </div>
+    </div>
+
+    <div class="cad-img">
+      <img class="main-img" src="images/classes-5.jpg" alt="">
+      <h3>Mathematics</h3>
+      <div class="teacher">
+        <div class="teacher-left">
+          <img src="images/user.jpg" alt="">
+          <p><b>Jhon Doe</b><br>Teacher</p>
+        </div>
+        <div class="price">$99</div>
+      </div>
+      <div class="details">
+        <div class="age"><span>Age:</span>3-5 Years</div>
+        <div class="time"><span>Time:</span>9-10 AM</div>
+        <div class="capacity"><span>Capacity:</span>30 Kids</div>
+      </div>
+    </div>
+
+    <div class="cad-img">
+      <img class="main-img" src="images/classes-6.jpg" alt="">
+      <h3>Science & Experiments</h3>
+      <div class="teacher">
+        <div class="teacher-left">
+          <img src="images/user.jpg" alt="">
+          <p><b>Jhon Doe</b><br>Teacher</p>
+        </div>
+        <div class="price">$99</div>
+      </div>
+      <div class="details">
+        <div class="age"><span>Age:</span>3-5 Years</div>
+        <div class="time"><span>Time:</span>9-10 AM</div>
+        <div class="capacity"><span>Capacity:</span>30 Kids</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="appointment-section1">
+  <!-- Form -->
+  <div class="form-box1"> 
+    <h2>Make Appointment</h2>
+    <form>
+      <div class="form-grid1">
+        <input type="text" placeholder="Guardian Name" required>
+        <input type="email" placeholder="Guardian Email" required>
+        <input type="text" placeholder="Child Name" required>
+        <input type="number" placeholder="Child Age" required>
+        <textarea placeholder="Message"></textarea>
+      </div>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <!-- Image -->
+  <div class="image-box1" data-aos="fade-up">
+    <img src="images/appointment copy.jpg" alt="Happy Child">
+  </div>
+</div>
+
+<section class="team-section">
+  <p class="para13">Popular Teachers</p>
+  <p class="para14">
+    Eirmod sed ipsum dolor sit rebum labore magna erat. Tempor ut dolore lorem kasd <br>
+    vero ipsum sit eirmod sit. Ipsum diam justo sed rebum vero dolor duo.
+  </p>
+
+  <div class="team-container" data-aos="fade-down-right">
+    <div class="team-member">
+      <img src="images/team-1.jpg" alt="Team Member 1">
+      <div class="team-info">
+        <h3>John Doe</h3>
+        <p>Teacher</p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="team-member">
+      <img src="images/team-2.jpg" alt="Team Member 2">
+      <div class="team-info">
+        <h3>Jane Smith</h3>
+        <p>Teacher</p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="team-member">
+      <img src="images/team-3.jpg" alt="Team Member 3">
+      <div class="team-info">
+        <h3>Emily Rose</h3>
+        <p>Teacher</p>
+        <div class="social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<p class="para15">Our Clients Say!</p>
+<p class="para16">
+  Eirmod sed ipsum dolor sit rebum labore magna erat. Tempor ut dolore lorem kasd <br>
+  vero ipsum sit eirmod sit. Ipsum diam justo sed rebum vero dolor duo.
+</p>
+
+
+
+
+<section class="testimonial-section">
+  <div class="testimonial-wrapper">
+
+    <!-- Testimonial 1 -->
+    <div class="testimonial-box">
+      <p>
+        "Tempor stet labore dolor clita stet diam amet ipsum dolor duo ipsum rebum stet dolor amet diam stet. 
+        Est stet ea lorem amet est kasd kasd erat eos."
+      </p>
+      <div class="client-info">
+        <img src="images/testimonial-1.jpg" alt="Client">
+        <div>
+          <h4>John Doe</h4>
+          <span>Parent</span>
+        </div>
+      </div>
+      <div class="quote">❝</div>
+    </div>
+
+    <!-- Testimonial 2 -->
+    <div class="testimonial-box">
+      <p>
+        "Tempor stet labore dolor clita stet diam amet ipsum dolor duo ipsum rebum stet dolor amet diam stet. 
+        Est stet ea lorem amet est kasd kasd erat eos."
+      </p>
+      <div class="client-info">
+        <img src="images/testimonial-2.jpg" alt="Client">
+        <div>
+          <h4>Jane Smith</h4>
+          <span>Parent</span>
+        </div>
+      </div>
+      <div class="quote">❝</div>
+    </div>
+
+    <!-- Testimonial 3 -->
+    <div class="testimonial-box">
+      <p>
+        "Tempor stet labore dolor clita stet diam amet ipsum dolor duo ipsum rebum stet dolor amet diam stet. 
+        Est stet ea lorem amet est kasd kasd erat eos."
+      </p>
+      <div class="client-info">
+        <img src="images/testimonial-3.jpg" alt="Client">
+        <div>
+          <h4>Emily Rose</h4>
+          <span>Parent</span>
+        </div>
+      </div>
+      <div class="quote">❝</div>
+    </div>
+
+  </div>
+
+  <!-- Navigation Buttons -->
+  <div class="testimonial-nav">
+    <button class="prev">❮</button>
+    <button class="next">❯</button>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-container">
+
+    <!-- Get In Touch -->
+    <div class="footer-contact">
+      <h3>Get In Touch</h3>
+      <p><img src="images/pin.gif" alt="" class="pin">123 Street, New York, USA</p>
+      <p><img src="images/phone.png" alt="" class="phone">+012 345 67890</p>
+      <p><img src="images/email.png" alt="" class="email">info@example.com</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <a href="#">About Us</a>
+      <a href="#">Contact Us</a>
+      <a href="#">Our Services</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+    </div>
+
+    <!-- Photo Gallery -->
+    <div class="footer-gallery">
+      <h3>Photo Gallery</h3>
+      <div class="gallery-images">
+        <img src="images/about-1.jpg" alt="">
+        <img src="images/about-2.jpg" alt="">
+        <img src="images/about-3.jpg" alt="">
+        <img src="images/classes-3.jpg" alt="">
+        <img src="images/classes-1.jpg" alt="">
+        <img src="images/classes-2.jpg" alt="">
+      </div>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-newsletter">
+      <h3>Newsletter</h3>
+      <p>Dolor amet sit justo amet elitr clita ipsum elitr est.</p>
+      <form>
+        <input type="email" placeholder="Your email" required>
+        <button type="submit">SignUp</button>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    © Your Site Name, All Rights Reserved. Designed By <a href="#">HTML Codex</a><br>
+    Distributed By: <a href="#">ThemeWagon</a>
+  </div>
+
+  <!-- Last Links -->
+  <div class="last">
+    <a href="#">HOME</a>
+    <a href="#">COOKIES</a>
+    <a href="#">HELP</a>
+    <a href="#">FAQs</a>
+  </div>
+</footer>
+
+
+
+ 
+
+<script src="script.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+ 
+</body>
+</html>

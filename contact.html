@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-sVb+N8XMj9PHQ6Yv3T/Fz+ZzjlsH4MFlVwrHKE5Yl9X5Ttr3OBPCiRIVp6DZXg1iLwLV0n4LPJRxK1kI5KVxwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    integrity="sha512-pap/VHnbk+t+M0EhYPdL5X/0cHvG5zN8nDg5H4G3Vp+1w1zq1qfE0eEKFgnCz6C+HnFqTfX+zF6B/1+p+Tz9Gw=="crossorigin="anonymous"
+    referrerpolicy="no-referrer" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+    .header {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .header img {
+      width: 100px;
+      height: 100px;
+    }
+      body {
+      font-family: 'Arial', sans-serif;
+      background: #ffffff;
+      color: #333;
+      margin: 0;
+      width: 90%;
+      align-items: center;
+      margin-left: 80px;
+    }
+    html{
+      background-color: palevioletred;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #78b1b5;
+      padding: 10px 20px;
+      position: relative;
+      flex-wrap: wrap;
+    }
+
+    .navbar .header img {
+      height: 50px;
+    }
+
+    .navbar .logo {
+      font-weight: bold;
+      font-size: 36px;
+      color: #0d0465;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a, .dropbtn {
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover, .dropbtn:hover {
+      background: rgba(255,255,255,0.2);
+      border-radius: 6px;
+    }
+
+    /* Dropdown */
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background: #78b1b5;
+      min-width: 160px;
+      border-radius: 6px;
+      overflow: hidden;
+      z-index: 10;
+    }
+
+    .dropdown-content a {
+      display: block;
+      padding: 8px 12px;
+      color: white;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* Buttons */
+    .btnn {
+      padding: 8px 16px;
+      border: none;
+      border-radius: 6px;
+      background: white;
+      color: #ff6b6b;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+      width: 150px;
+    }
+
+    .btnn:hover {
+      background: #f1f1f1;
+    }
+
+    /* Hamburger for mobile */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .hamburger div {
+      width: 25px;
+      height: 3px;
+      background: white;
+      margin: 4px 0;
+      transition: 0.3s;
+    }
+
+    /* Mobile Styles */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: #78b1b5;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        z-index: 9;
+        padding: 10px 0;
+      }
+
+      .navbar .logo{
+        margin-left: -40px;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+
+      /* Button now visible in mobile menu */
+      .nav-links .btnn {
+        display: block;
+        margin: 10px auto;
+      }
+        body{
+        margin-left: -30px;
+        margin-left: 20px;
+      }
+      
+
+    }
+    .photo{
+        width: 60px;
+        height: 60px;
+        margin-left: 300px;
+
+} 
+ .contact-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 150px; /* space between items */
+      padding: 20px;
+      background: #f9f9f9;
+    }
+
+  .contact-item {
+      display: flex;
+      flex-direction: column; /* text below image */
+      align-items: center;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      font-size: 18px;
+      color: #333;
+    }
+
+    .contact-item img {
+      width: 50px;   /* bigger image */
+      height: 50px;
+      margin-bottom: 10px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .contact-container {
+        flex-direction: column;
+        gap: 30px;
+      }
+    }
+ 
+    /* Contact Container */
+    .contact-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 40px 10%;
+    }
+
+    /* Contact Form */
+    .contact-form {
+      flex: 1 1 45%;
+      min-width: 300px;
+      background: #ffecec;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .contact-form h2 {
+      margin-bottom: 15px;
+      color: #ff5722;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .contact-form button {
+      width: 100%;
+      background: #ff5722;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .contact-form button:hover {
+      background: #e64a19;
+    }
+
+    /* Map Section */
+    .contact-map {
+      flex: 1 1 45%;
+      min-width: 300px;
+    }
+
+    .contact-map iframe {
+      width: 100%;
+      height: 400px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    /* Responsive for Tablets & Mobiles */
+    @media (max-width: 768px) {
+      .contact-container {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+      }
+
+      .contact-form,
+      .contact-map {
+        width: 100%;
+      }
+    }
+     /* Contact Container */
+    .contact-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 30px;
+      padding: 40px 10%;
+    }
+
+    /* Contact Form Box */
+    .contact-form {
+      flex: 1 1 45%;
+      min-width: 320px;
+      background: #ffffff;
+      padding: 25px 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .contact-form h2 {
+      margin-bottom: 20px;
+      color: #ff5722;
+      font-size: 24px;
+      text-align: center;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px 15px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 15px;
+      outline: none;
+      transition: border 0.3s ease;
+    }
+
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: #ff5722;
+    }
+
+    .contact-form textarea {
+      resize: none;
+      height: 120px;
+    }
+
+    .contact-form button {
+      width: 100%;
+      background: #ff5722;
+      color: white;
+      padding: 14px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .contact-form button:hover {
+      background: #e64a19;
+    }
+
+    /* Map Section Box */
+    .contact-map {
+      flex: 1 1 45%;
+      min-width: 320px;
+      background: #ffffff;
+      padding: 10px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .contact-map iframe {
+      width: 100%;
+      height: 400px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    /* Responsive for Tablets & Mobiles */
+    @media (max-width: 768px) {
+      .contact-container {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+      }
+
+      .contact-form,
+      .contact-map {
+        width: 100%;
+      }
+    }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+footer {
+  background: #0d3b3f;
+  color: #fff;
+  padding: 50px 20px 20px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns:repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* Footer Titles */
+.footer-container h3 {
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Get in Touch */
+.footer-contact p {
+  margin-bottom: 10px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.footer-contact img {
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+/* Quick Links */
+.footer-links a {
+  display: block;
+  margin-bottom: 10px;
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ff6b6b;
+}
+
+/* Photo Gallery */
+.footer-gallery .gallery-images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.footer-gallery img {
+  width: 60px;
+  height: 70px;
+  object-fit: cover;
+}
+
+/* Newsletter */
+.footer-newsletter p {
+  font-size: 14px;
+  margin-bottom: 15px;
+  color: #ddd;
+}
+
+.footer-newsletter input {
+  padding: 10px;
+  width: 70%;
+  border: none;
+  border-radius: 6px 0 0 6px;
+  outline: none;
+}
+
+.footer-newsletter button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 0 6px 6px 0;
+  background: #ff6b6b;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-newsletter button:hover {
+  background: #e85a5a;
+}
+
+/* Bottom */
+.footer-bottom {
+  margin-top: 40px;
+  font-size: 14px;
+  color: #ccc;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  padding-top: 15px;
+}
+
+.footer-bottom a {
+  color: #ff6b6b;
+  text-decoration: none;
+}
+
+/* Last links */
+.last {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: -40px;
+  float:right;
+}
+
+.last a {
+  color: white;
+  text-decoration:none;
+  font-size: 15px;
+  transition: color 0.3s;
+}
+
+.last a:hover {
+  color: #ff0d00;
+}
+
+/* Responsive Footer */
+@media (max-width: 992px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .footer-container {
+    grid-template-columns:1fr;
+    gap: 20px;
+  }
+
+  .footer-newsletter input {
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 10px;
+  }
+
+  .footer-newsletter button {
+    width: 100%;
+    border-radius: 6px;
+  }
+
+  .last {
+    justify-content: center;
+    margin-top: 10px;
+   margin-right: 100px;
+   position: absolute;
+  }
+  footer {
+    height: 900px;
+
+  }
+
+  .footer-gallery .gallery-images {
+    justify-content: center;
+  }
+}
+    @media (max-width: 992px) {
+            footer {
+    height: 950px;
+
+  }
+  .last a{
+    margin-top: 30px;
+    font-size: 10px;
+    margin-left: 10px;
+  }
+          }
+
+/* Small icons */
+.pin, .phone, .email {
+  height: 20px;
+  width: 20px;
+  vertical-align: middle;
+  margin-bottom: -5px;
+}
+    </style>
+</head>
+<body>
+    <div class="navbar">
+    <div class="header"><img src="images/reading.png" alt="logo"></div>
+    <div class="logo">Kider</div>
+
+    <!-- Hamburger -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <div></div><div></div><div></div>
+    </div>
+
+    <!-- Nav Links with Button inside -->
+    <div class="nav-links">
+      <a href="children.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="classes.html">Classes</a>
+      <div class="dropdown">
+        <span class="dropbtn">Pages ▾</span>
+        <div class="dropdown-content">
+          <a href="about.html">Become a teacher</a>
+          <a href="#">school facilities</a>
+          <a href="#">Popular Teachers</a>
+          <a href="#">make appointment</a>
+          <a href="#">Testimonial</a>
+          <a href="#">404 Error</a>
+        </div>
+      </div>
+      <a href="contact.html">Contact Us</a>
+      <button class="btnn">Join Us →</button>
+    </div>
+  </div>
+<section>
+    <img src="images/carousel-1.jpg" alt="" width="100%" height="500px" style="margin-top: -50px;">
+</section>
+<br><br><br>
+<p style="text-align: center; font-size: 30px;">Get In Touch</p><br>
+<p style="text-align: center; font-size: 20px;">Eirmod sed ipsum dolor sit rebum labore magna erat. Tempor ut dolore lorem kasd<br> vero ipsum sit eirmod sit. Ipsum diam justo sed rebum vero dolor duo.</p>
+  <br><br><br>
+  
+
+     <div class="contact-container" data-aos="fade-up">
+    <div class="contact-item">
+      <img src="images/image_5667841.png" alt="Location">
+      <p>123 Street, New York, USA</p>
+    </div>
+
+    <div class="contact-item">
+      <img src="images/email.png" alt="Email">
+      <p>info@example.com</p>
+    </div>
+
+    <div class="contact-item">
+      <img src="images/phone.png" alt="Phone">
+      <p>+012 345 6789</p>
+    </div>
+  </div>
+
+
+  
+  <!-- Contact Section -->
+  <section class="contact-container">
+
+    <!-- Contact Form -->
+    <div class="contact-form">
+      <h2>Contact Us</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="text" placeholder="Subject" required>
+        <textarea rows="5" placeholder="Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+</section>
+
+ <!-- Map Section -->
+    <div class="contact-map">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d24156.35704977665!2d-74.0159728!3d40.7127281!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a31628c7b1d%3A0x7ab0fdf2b2d81a31!2sNew%20York%2C%20USA!5e0!3m2!1sen!2sin!4v1696012345678"
+        allowfullscreen 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+
+
+  <footer>
+  <div class="footer-container" data-aos="fade-right">
+
+    <!-- Get In Touch -->
+    <div class="footer-contact">
+      <h3>Get In Touch</h3>
+      <p><img src="images/pin.gif" alt="" class="pin">123 Street, New York, USA</p>
+      <p><img src="images/phone.png" alt="" class="phone">+012 345 67890</p>
+      <p><img src="images/email.png" alt="" class="email">info@example.com</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <a href="#">About Us</a>
+      <a href="#">Contact Us</a>
+      <a href="#">Our Services</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+    </div>
+
+    <!-- Photo Gallery -->
+    <div class="footer-gallery">
+      <h3>Photo Gallery</h3>
+      <div class="gallery-images">
+        <img src="images/about-1.jpg" alt="">
+        <img src="images/about-2.jpg" alt="">
+        <img src="images/about-3.jpg" alt="">
+        <img src="images/classes-3.jpg" alt="">
+        <img src="images/classes-1.jpg" alt="">
+        <img src="images/classes-2.jpg" alt="">
+      </div>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-newsletter">
+      <h3>Newsletter</h3>
+      <p>Dolor amet sit justo amet elitr clita ipsum elitr est.</p>
+      <form>
+        <input type="email" placeholder="Your email" required>
+        <button type="submit">SignUp</button>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    © Your Site Name, All Rights Reserved. Designed By <a href="#">HTML Codex</a><br>
+    Distributed By: <a href="#">ThemeWagon</a>
+  </div>
+
+  <!-- Last Links -->
+  <div class="last">
+    <a href="#">HOME</a>
+    <a href="#">COOKIES</a>
+    <a href="#">HELP</a>
+    <a href="#">FAQs</a>
+  </div>
+</footer>
+
+
+
+
+
+
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+
+
+    <script>
+    function toggleMenu() {
+      const navLinks = document.querySelector('.nav-links');
+      navLinks.classList.toggle('active');
+    }
+</script>
+</body>
+</html>
